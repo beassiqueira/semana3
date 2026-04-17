@@ -1,0 +1,9 @@
+/workspaces/semana3/cadastro/obj/Debug/net10.0/cadastro.csproj.AssemblyReference.cache
+/workspaces/semana3/cadastro/obj/Debug/net10.0/rpswa.dswa.cache.json
+/workspaces/semana3/cadastro/obj/Debug/net10.0/cadastro.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/semana3/cadastro/obj/Debug/net10.0/cadastro.AssemblyInfoInputs.cache
+/workspaces/semana3/cadastro/obj/Debug/net10.0/cadastro.AssemblyInfo.cs
+/workspaces/semana3/cadastro/obj/Debug/net10.0/cadastro.csproj.CoreCompileInputs.cache
+/workspaces/semana3/cadastro/obj/Debug/net10.0/cadastro.MvcApplicationPartsAssemblyInfo.cs
+/workspaces/semana3/cadastro/obj/Debug/net10.0/cadastro.MvcApplicationPartsAssemblyInfo.cache
+/workspaces/semana3/cadastro/obj/Debug/net10.0/cadastro.sourcelink.json
