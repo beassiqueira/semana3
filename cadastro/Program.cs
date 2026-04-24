@@ -1,34 +1,55 @@
+using cadastro.Models;
+
 var builder = WebApplication.CreateBuilder(args);
 
-// Add services to the container.
-// Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
-builder.Services.AddOpenApi();
+builder.WebHost.UseUrls("http://0.0.0.0:8000");
 
 var app = builder.Build();
 
-    app.MapGet("/", () => {
-        return Results.Ok ("API funcionando com APS.NET");
+// Vetor e varivel auxiliar de controle
+Funcionario[] funcionarios = new Funcionario[100];
+int contador = 0;
+
+app.MapGet("/", () => "API de funcionários da SkyMoon S.A. em execução.");
+
+app.MapGet("/vetor", () =>
+{
+    int[] numeros = new int[3];
+
+    numeros[0] = 10;
+    numeros[1] = 55;
+    numeros[2] = 77;
+
+    Console.WriteLine("Valor: " + numeros[0]);
+    Console.WriteLine("Valor: " + numeros[1]);
+    Console.WriteLine("Valor: " + numeros[2]);
+
+    return Results.Ok(new
+    {
+        numeros
+    });
+
 });
 
-    app.MapGet("/for", () => {
-      for (int i = 0, i < 5; i++);{
-        Console.WriteLine(i);
+app.MapGet("/vetor/funcionario/{nome}", (string nome) =>
+{
+    Funcionario funcionario = new Funcionario();
+
+    funcionario.Nome = nome;
+
+    funcionarios[contador] = funcionario;
+    contador++;
+
+    return Results.Ok(new
+{
+    funcionarios
+});
+});
+
+app.MapGet ("/vetor/funcionario", ()=> {
+    for(int i = 0; i < contador; i++){
+        Console.WriteLine ("Funcionario: " + funcionarios [i].Nome);
     }
 });
 
-    app.MapGet("/while", () => {
-     int i = 0;
-
-     while (i < 5) {
-        Console.WriteLine(i);
-        i++;
-     }
-});
-
-    app.MapGet("/for", () => {
-      Funcionario funcionario = new ();
-});
-    
-
-
-
+app.Run();

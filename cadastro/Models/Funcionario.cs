@@ -1,26 +1,12 @@
-namespace myapi.cadastro;
+namespace cadastro.Models;
 
-public class Funcionario
-{
+public class Funcionario{
+    //atributos
     private string? nome;
-    private string? cargo;
-    private string? departamento;
-    
+
     public string? Nome
     {
-        get { return nome; }
-        set { nome = value; }
-    }
-    
-    public string? Cargo
-    {
-        get { return cargo; }
-        set { cargo = value; }
-    }
-    
-    public string? Departamento
-    {
-        get { return departamento; }
-        set { departamento = value; }
+      get {return nome;}  
+      set {nome = value;}
     }
 }
